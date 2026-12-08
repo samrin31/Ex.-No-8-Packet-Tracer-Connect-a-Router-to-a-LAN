@@ -1,5 +1,5 @@
 # Ex. No: 8   Packet Tracer: Connect a Router to a LAN
-# Date: ___________
+# Date: 29.11.2026
 ________________________________________<br>
 # Objective
 Configure and verify router LAN/WAN interfaces in Cisco Packet Tracer and test end-to-end connectivity.<br>
@@ -112,8 +112,13 @@ ________________________________________<br>
 ________________________________________<br>
 # Output (Attach Screenshots)
 •	show ip interface brief on R1 and R2 (after configuration)<br>
+<img width="1047" height="622" alt="Screenshot 2026-12-08 172702" src="https://github.com/user-attachments/assets/b505837f-5447-4b22-80e2-ef73dd373200" />
 •	show ip route on R1 and R2<br>
+<img width="1045" height="622" alt="Screenshot 2026-12-08 172715" src="https://github.com/user-attachments/assets/b81ae142-65d5-4cb0-bad9-c828879a918a" />
+<img width="1048" height="616" alt="Screenshot 2026-12-08 172829" src="https://github.com/user-attachments/assets/3c790845-5217-45a3-bf5f-d4fe77eb597e" />
 •	Successful ping PC1 → PC4; R2 → PC2<br>
+<img width="1042" height="617" alt="Screenshot 2026-12-08 172817" src="https://github.com/user-attachments/assets/8167d65c-7b9e-48fb-9c6e-95f112b13ca2" />
+
 •	Interface up messages after no shutdown on each link <br>
 ________________________________________<br>
 # Result
